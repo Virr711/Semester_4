@@ -1,0 +1,52 @@
+# Nmap 7.99 scan initiated Tue Jul 21 08:53:17 2026 as: nmap -sV -O -oN "C:\\Users\\Win Demo\\hasil_scanning_Kemenag.txt" www.kemenag.go.id
+RTTVAR has grown to over 2.3 seconds, decreasing to 2.0
+RTTVAR has grown to over 2.3 seconds, decreasing to 2.0
+RTTVAR has grown to over 2.3 seconds, decreasing to 2.0
+RTTVAR has grown to over 2.3 seconds, decreasing to 2.0
+RTTVAR has grown to over 2.3 seconds, decreasing to 2.0
+RTTVAR has grown to over 2.3 seconds, decreasing to 2.0
+RTTVAR has grown to over 2.3 seconds, decreasing to 2.0
+RTTVAR has grown to over 2.3 seconds, decreasing to 2.0
+RTTVAR has grown to over 2.3 seconds, decreasing to 2.0
+RTTVAR has grown to over 2.3 seconds, decreasing to 2.0
+RTTVAR has grown to over 2.3 seconds, decreasing to 2.0
+RTTVAR has grown to over 2.3 seconds, decreasing to 2.0
+RTTVAR has grown to over 2.3 seconds, decreasing to 2.0
+RTTVAR has grown to over 2.3 seconds, decreasing to 2.0
+RTTVAR has grown to over 2.3 seconds, decreasing to 2.0
+RTTVAR has grown to over 2.3 seconds, decreasing to 2.0
+Nmap scan report for www.kemenag.go.id (103.7.13.243)
+Host is up (0.069s latency).
+Other addresses for www.kemenag.go.id (not scanned): fd00:aa:bb:20b0::6707:df3
+Not shown: 981 closed tcp ports (reset)
+PORT     STATE SERVICE        VERSION
+53/tcp   open  domain         (generic dns response: NXDOMAIN)
+80/tcp   open  tcpwrapped
+144/tcp  open  tcpwrapped
+683/tcp  open  tcpwrapped
+1040/tcp open  tcpwrapped
+1070/tcp open  gmrupdateserv?
+1076/tcp open  tcpwrapped
+1311/tcp open  tcpwrapped
+1718/tcp open  tcpwrapped
+5003/tcp open  filemaker?
+5555/tcp open  tcpwrapped
+5850/tcp open  tcpwrapped
+5986/tcp open  tcpwrapped
+6002/tcp open  tcpwrapped
+8000/tcp open  tcpwrapped
+8090/tcp open  tcpwrapped
+8192/tcp open  tcpwrapped
+8292/tcp open  tcpwrapped
+8400/tcp open  tcpwrapped
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port53-TCP:V=7.99%I=7%D=7/21%Time=6A5ED192%P=i686-pc-windows-windows%r(
+SF:DNS-SD-TCP,7B,"\0y\0\0\x80\x83\0\x01\0\0\0\x01\0\0\t_services\x07_dns-s
+SF:d\x04_udp\x05local\0\0\x0c\0\x01\0\0\x06\0\x01\0\0\x0e\n\0@\x01a\x0croo
+SF:t-servers\x03net\0\x05nstld\x0cverisign-grs\x03com\0x\xc3g\xc1\0\0\x07\
+SF:x08\0\0\x03\x84\0\t:\x80\0\x01Q\x80");
+OS fingerprint not ideal because: Didn't receive UDP response. Please try again with -sSU
+No OS matches for host
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Tue Jul 21 08:55:59 2026 -- 1 IP address (1 host up) scanned in 162.96 seconds
